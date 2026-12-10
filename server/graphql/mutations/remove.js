@@ -11,7 +11,7 @@ exports.remove = {
     }
   },
   resolve(root, params) {
-    const removedtodo = TodoModel.findByIdAndRemove(params.id).exec();
+    const removedtodo = TodoModel.findByIdAndDelete(params.id).exec();
     if (!removedtodo) {
       throw new Error('Error')
     }
